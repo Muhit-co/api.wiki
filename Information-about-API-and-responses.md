@@ -1,6 +1,6 @@
 ## URLs
 
-Test api: http://muhit-area51.elasticbeanstalk.com
+Test api: http://api51.muhit.co
 Live api: http://api1.muhit.co
 
 ## Responses
