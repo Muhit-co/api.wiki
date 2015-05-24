@@ -54,7 +54,7 @@ Response for your request:
         "client_id": "1",
         "client_secret": "1",
         "email": "guneycan@gmail.com",
-        "password": "passwd",
+        "password": "",
         "username": "gcg",
         "first_name": "Guney Can"
     }
