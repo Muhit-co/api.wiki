@@ -2,6 +2,8 @@
 
 Test api: http://api51.muhit.co
 Live api: http://api1.muhit.co
+iProxy: http://d1vwk06lzcci1w.cloudfront.net
+
 
 ## Responses
 All successfull API responses will return HTTP 200 header. All failed api calls will return the appropriate HTTP error headers and detailed error messages with response.msg object. 
@@ -60,3 +62,8 @@ Response for your request:
     }
 }
 ```
+
+## Image resizer a.k.a. iProxy
+
+you can resize images on your requests via http(s)://{iproxy.url}/{Width}x{Height}/{imagefile}
+
