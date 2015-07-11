@@ -10,7 +10,9 @@ with the data:
   "desc": "herşey beni çok rahatsız ediyor kaptan ya... ", 
   "location":"Karaköy, Beyoğlu, İstanbul", 
   "tags": ["1", "2"],
-  "images": [BASE64ENCODED_IMAGE1, BASE64_ENCODED_IMAGE2, ...]
+  "images": [BASE64ENCODED_IMAGE1, BASE64_ENCODED_IMAGE2, ...],
+  "coordinates": "41.062071499999995, 29.0092178",
+  "is_anonymous": 0
 }
 ```
 
