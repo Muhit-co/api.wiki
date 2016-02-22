@@ -1,0 +1,17 @@
+### .env
+There is an env.example file included in the repo that contains all the necessary configs for your vagrants:
+https://github.com/Muhit-co/api/blob/master/.env.example
+* Copy the example env file to env: ` cp .env.example .env`
+
+### vagrant setup
+* in the api directory, type `vagrant up`
+* ssh into the vagrant machine with `vagrant ssh` 
+* type `cd muhit` inside this machine to switch to the muhit directory
+* type `composer install` to install all the requirements 
+* type `php artisan migrate` to run the latest database migrations.
+
+### errors
+If you get any composer errors regarding some timeout because of npm install, you can run npm install and then composer install. This might happen depending on your connection speed during the first time. Once you get all the npm and composer dependencies you should be good to go for future updates. 
+
+### dev database
+The seeder sql file should contain couple of users and issues. 
